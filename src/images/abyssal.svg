@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
   <defs>
     <linearGradient id="abyss-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#1e2252"/>
-      <stop offset="1" stop-color="#5c6385"/>
+      <stop stop-color="#2b375d"/>
+      <stop offset="1" stop-color="#5a5f78"/>
     </linearGradient>
     <radialGradient id="abyss-glow">
-      <stop stop-color="#acbdc8" stop-opacity=".3"/>
+      <stop stop-color="#aab7bf" stop-opacity=".3"/>
       <stop offset="1" stop-color="#bdc2cc" stop-opacity="0"/>
     </radialGradient> 
   </defs>
@@ -19,7 +19,7 @@
     <path d="M400 126c-48 75-43 139 24 174 76 41 170-4 166-82-3-69-81-100-142-59-61 41-47 126 18 149 59 20 103-32 84-78-17-42-75-38-88-2-10 27 20 47 42 31" stroke-width="4" opacity=".52"/>
     <path d="M400 141c-62 91-60 170 20 213 93 51 212-5 207-101-4-86-101-126-177-74-77 52-59 160 23 189 75 26 132-42 107-101-22-55-98-50-115-3-13 36 27 61 55 41" stroke-width="3" opacity=".38"/>
   </g>
-  <g fill="#d3e6d5" opacity=".5">
+  <g fill="#d3e0e6" opacity=".5">
     <circle cx="147" cy="195" r="3"/><circle cx="651" cy="177" r="3"/>
     <circle cx="205" cy="384" r="2"/><circle cx="603" cy="410" r="3"/>
     <circle cx="319" cy="87" r="2"/><circle cx="485" cy="503" r="2"/>

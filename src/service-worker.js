@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'koncentrator-static-';
-const CACHE_NAME = `${CACHE_PREFIX}v3`;
+const CACHE_NAME = `${CACHE_PREFIX}v4`;
 const SHELL_FILES = [
   './',
   './index.html',
