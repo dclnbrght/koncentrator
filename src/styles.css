@@ -1,8 +1,17 @@
 :root {
   color-scheme: dark;
   font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: #0c1018;
-  color: #f1f1e3;
+  --color-page-background: #0c1018;
+  --color-primary-text: #f1f1e3;
+  --color-muted-text: #9da7b5;
+  --color-white: #fff;
+  --color-playing: #71d4a7;
+  --rgb-primary-text: 241, 241, 227;
+  --rgb-playing: 113, 212, 167;
+  --rgb-white: 255, 255, 255;
+  --rgb-black: 0, 0, 0;
+  background: var(--color-page-background);
+  color: var(--color-primary-text);
 }
 
 * {
@@ -16,7 +25,7 @@ body {
   background:
     radial-gradient(circle at 15% 0%, rgba(77, 134, 168, 0.13), transparent 28rem),
     radial-gradient(circle at 90% 100%, rgba(214, 91, 136, 0.08), transparent 32rem),
-    #0c1018;
+    var(--color-page-background);
 }
 
 button {
@@ -39,7 +48,7 @@ button {
 
 .eyebrow {
   margin: 0.8em 0 0 0.25em;
-  color: #9da7b5;
+  color: var(--color-muted-text);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -73,8 +82,8 @@ h1 {
 }
 
 .status.is-playing .status-dot {
-  background: #71d4a7;
-  box-shadow: 0 0 1em rgba(113, 212, 167, 0.7);
+  background: var(--color-playing);
+  box-shadow: 0 0 1em rgba(var(--rgb-playing), 0.7);
 }
 
 #statusText {
@@ -106,30 +115,30 @@ h1 {
   min-height: 8em;
   height: 8em;
   padding: 0;
-  border: 0.0625em solid rgba(255, 255, 255, 0.09);
+  border: 0.0625em solid rgba(var(--rgb-white), 0.09);
   border-radius: 1.375em;
   background: #171c26;
-  color: #fff;
+  color: var(--color-white);
   text-align: left;
   cursor: pointer;
-  box-shadow: 0 0.875em 2.5em rgba(0, 0, 0, 0.16);
+  box-shadow: 0 0.875em 2.5em rgba(var(--rgb-black), 0.16);
   transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
 .audio-tile:hover {
   transform: translateY(-0.25em);
-  border-color: rgba(255, 255, 255, 0.18);
-  box-shadow: 0 1.25em 3.125em rgba(0, 0, 0, 0.24);
+  border-color: rgba(var(--rgb-white), 0.18);
+  box-shadow: 0 1.25em 3.125em rgba(var(--rgb-black), 0.24);
 }
 
 .audio-tile:focus-visible {
-  outline: 0.1875em solid #fff;
+  outline: 0.1875em solid var(--color-white);
   outline-offset: 0.25em;
 }
 
 .audio-tile[aria-pressed="true"] {
   border-color: var(--tile-accent);
-  box-shadow: 0 1em 2.75em rgba(0, 0, 0, 0.28), 0 0 0 0.0625em var(--tile-accent);
+  box-shadow: 0 1em 2.75em rgba(var(--rgb-black), 0.28), 0 0 0 0.0625em var(--tile-accent);
 }
 
 .tile-image {
@@ -158,10 +167,10 @@ h1 {
   position: absolute;
   top: 0.875em;
   left: 1.3em;
-  color: rgba(241, 241, 227, 0.6);
+  color: rgba(var(--rgb-primary-text), 0.6);
   font-size: 0.75rem;
   font-weight: 600;
-  text-shadow: 0 0.0625em 0.25em rgba(0, 0, 0, 0.8);
+  text-shadow: 0 0.0625em 0.25em rgba(var(--rgb-black), 0.8);
 }
 
 .tile-details {
@@ -188,9 +197,9 @@ h1 {
   height: 2.75em;
   place-items: center;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(var(--rgb-white), 0.96);
   color: #10141c;
-  box-shadow: 0 0.375em 1.125em rgba(0, 0, 0, 0.22);
+  box-shadow: 0 0.375em 1.125em rgba(var(--rgb-black), 0.22);
 }
 
 .play-icon {
@@ -204,7 +213,7 @@ h1 {
 
 .audio-tile[aria-pressed="true"] .play-button {
   background: var(--tile-accent);
-  color: #fff;
+  color: var(--color-white);
 }
 
 .audio-tile[aria-pressed="true"] .play-icon {
@@ -213,6 +222,17 @@ h1 {
   margin: 0;
   border: 0;
   background: linear-gradient(90deg, currentColor 0 0.1875em, transparent 0.1875em 0.4375em, currentColor 0.4375em 0.625em);
+}
+
+.app-footer {
+  margin-top: 4.5em;
+  text-align: center;
+  color: var(--color-muted-text);
+  font-size: 0.875rem;
+}
+
+.app-footer a {
+  color: var(--color-muted-text);
 }
 
 .error-message {
